@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special Valentine's Day invitation from Jazca Mendoza - Will You Be My Valentine?">
+    <meta name="keywords" content="Valentine's Day, invitation, romantic, love">
+    <meta name="author" content="Jazca Mendoza">
+    
+    <!-- Open Graph Meta Tags for Social Sharing -->
+    <meta property="og:title" content="Will You Be My Valentine? 💕">
+    <meta property="og:description" content="A special invitation from Jazca Mendoza">
+    <meta property="og:type" content="website">
+    
+    <title>Will You Be My Valentine? 💕</title>
+    
+    <!-- Google Fonts - Distinctive romantic typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cormorant+Garamond:wght@300;400;500&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating hearts background animation -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Confetti container for celebration -->
+    <canvas id="confettiCanvas"></canvas>
+    
+    <!-- Music control button -->
+    <button class="music-control" id="musicControl" aria-label="Toggle background music">
+        🎵
+    </button>
+    
+    <!-- Hidden audio element -->
+    <audio id="bgMusic" loop>
+        <!-- Placeholder for background music - using a data URI for a simple tone -->
+        <source src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBTGH0fPTgjMGHm7A7+OZSA0PVKzn77BfGwc8ltryy3opBSh+zPLaizsIGGS57OihUBELTKXh8bllHAU2kdXyz3kpBSh7yfDckUAIE1y16+2nVRQJQ5zd8sN0IgU0iNLy2Ik4BhlovOzmnU4PC1ap5PC1ZBwGPJHU8s15KwUoe8rx3I4+BxJctejtp1UUCkOb3fPCdSMFNIfR8tiKOQYZZ7rq55xPDwxUqeTwtmQdBjuR1vLOeiwFKXvL8d2RQQgSXLbq7adWFAlEnN7ywXYiBTWI0fPYijoGGGS76+ecTw8LVqvj8bZlHQc7kdXy0HkrBSh8yvLejj8IE1y36+2mVhQKQ5vd8sJ2IgU0h9Hx2Ys5Bhplueznm08OC1Wr5fCzYhwHOpPV8tB5LAUpfMrx3I0/CBNcuOntplUVCkOa3fPBdyIFNYjS8tiKOQYZZLrs5ppNDgtWrOTwtWQcBzyS1PLPeC0GKX3K8NyPPwgTXLnp7aZWFQlDm93zwngiBDWH0fLXizoGGmW56+eaTQ4NVqzl77RjGwY8k9TyzngsBit+y/HcjD4HElyz6O2mVRQKRJrd88J4JAQ2iNLy14o7Bxlluuvom04OC1at5O+zYRsFPJPU8tB5KwYpc8vx3Y0+BxJctOjtplYTCkOa3PPBeCAENojR8diKPAcZZbnr6JpODQxWrefwtGIcBzyU1PLPeCsFKXzK8d2NPQcTXLXo7aZWEwpEmt3ywXggBTaI0fHZizsHGWS46+iaTg0MVq7k8LRjHAc9lNTyz3krBSh9y/DejT0IE1y16O2mVhMJRJnd88J5IwUzh9Hx2Yo8BRlkuevomk0ODFat5PCzYRwFPJTT8tB4LAYrfc3w3I0+CBNctOjtplYTCkSa3fPBeSMFM4fR8dmKPAYZY7js6ZtODgxWreTws2IcBzyU1fLPeCsFKX3L8NyOPwgTW7To7aZWEwpEmN7zwnkiBDOI0fLZijsGGWK56+maTg0MVqzk8LRhGwU8k9Xyz3gtBSh9y/DcjT4IE1y16O2mVhMJRJre88F5IwQ0h9Hy14s7Bhlkuevom04NDFat5O+zYRsGPJPU8tB5LAYqfcvx3I0+CBNctOjtplYTCkSa3fPBeScEM4fS8dmKOwcZZLnr6ZpODQxVrefws2EcBT2T1PLPeSsGKX3L8NyOPQgTXLTo7aZWEwpEmNzyw3kiBDSH0fLZizoGGmW56uiaTQ4LVqzl8LNhGwU8k9Xy0HksBS1+zPHcjj0IE1y16O2mVhMKRJrd8sFgIA==" type="audio/wav">
+    </audio>
+    
+    <!-- Main content wrapper -->
+    <div class="main-wrapper">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-content">
+                <div class="floating-hearts-hero">
+                    <span class="heart-icon">💕</span>
+                    <span class="heart-icon">💖</span>
+                    <span class="heart-icon">❤️</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Will You Be</span>
+                    <span class="title-line title-emphasis">My Valentine?</span>
+                </h1>
+                <p class="hero-subtitle">A special invitation for <span class="sender-name">Jazca Mendoza</span></p>
+                
+                <!-- Animated heart button -->
+                <button class="heart-button" id="heartButton">
+                    <span class="button-heart">💌</span>
+                    <span class="button-text">Open My Heart</span>
+                    <span class="button-shimmer"></span>
+                </button>
+            </div>
+            
+            <!-- Scroll indicator -->
+            <div class="scroll-indicator">
+                <span class="scroll-text">Scroll to explore</span>
+                <span class="scroll-arrow">↓</span>
+            </div>
+        </section>
+        
+        <!-- Romantic Message Section (Initially Hidden) -->
+        <section class="message-section" id="messageSection">
+            <div class="message-container">
+                <div class="message-card">
+                    <div class="message-header">
+                        <span class="message-icon">💝</span>
+                        <h2 class="message-title">A Message From My Heart</h2>
+                    </div>
+                    <div class="message-body">
+                        <p class="message-text message-intro">
+                            Hi love, baluku naman pag valentines etamu lulwal kasi pin bday ng jaze pero syempre as your boyfriend, I would still like to ask you hehehe.
+                        </p>
+                        <p class="message-text">
+                            From the moment our paths crossed, you've brought a warmth into my life that I never knew I was missing. 
+                            Your smile brightens even my cloudiest days, and your laughter is the melody that makes my heart dance.
+                        </p>
+                        <p class="message-text">
+                            Every conversation we share, every moment we spend together, feels like a precious gift. 
+                            You have a way of making the ordinary feel extraordinary, and I find myself treasuring even the smallest memories we create.
+                        </p>
+                        <p class="message-text">
+                            This Valentine's Day, I wanted to do something special to show you just how much you mean to me. 
+                            You deserve to feel celebrated, cherished, and appreciated for the incredible person you are.
+                        </p>
+                        <p class="message-text message-signature">
+                            Will you join me for an evening as special as you are?
+                            <br>
+                            <span class="signature">Adam 💕</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Event Details Section -->
+        <section class="details-section" id="details">
+            <div class="details-container">
+                <h2 class="section-title">
+                    <span class="title-decoration">✨</span>
+                    Event Details
+                    <span class="title-decoration">✨</span>
+                </h2>
+                
+                <div class="details-grid">
+                    <div class="detail-card">
+                        <div class="detail-icon">📅</div>
+                        <h3 class="detail-title">Date</h3>
+                        <p class="detail-info">February 14, 2026</p>
+                        <p class="detail-subtext">Valentine's Day</p>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon">🕐</div>
+                        <h3 class="detail-title">Time</h3>
+                        <p class="detail-info">6:00 PM</p>
+                        <p class="detail-subtext">Evening elegance</p>
+                    </div>
+                    
+                    <div class="detail-card">
+                        <div class="detail-icon">📍</div>
+                        <h3 class="detail-title">Location</h3>
+                        <p class="detail-info">Hotel in Clark</p>
+                        <p class="detail-subtext">A special evening getaway</p>
+                    </div>
+                </div>
+                
+                <!-- Countdown Timer -->
+                <div class="countdown-container">
+                    <h3 class="countdown-title">Time Until Our Special Evening</h3>
+                    <div class="countdown-timer" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="days">00</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="seconds">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- RSVP Section -->
+        <section class="rsvp-section" id="rsvp">
+            <div class="rsvp-container">
+                <h2 class="section-title">
+                    <span class="title-decoration">💗</span>
+                    Say Yes?
+                    <span class="title-decoration">💗</span>
+                </h2>
+                
+                <p class="rsvp-subtitle">I'd be absolutely delighted to spend this special day with you</p>
+                
+                <form class="rsvp-form" id="rsvpForm">
+                    <div class="form-group">
+                        <label for="guestName" class="form-label">Your Name</label>
+                        <input 
+                            type="text" 
+                            id="guestName" 
+                            name="guestName" 
+                            class="form-input" 
+                            placeholder="Tell me who's making my heart skip..."
+                            required
+                        >
+                    </div>
+                    
+                    <div class="response-buttons">
+                        <button type="button" class="response-btn yes-btn" data-response="yes-love">
+                            <span class="btn-icon">❤️</span>
+                            <span class="btn-text">Yes, I'd love to!</span>
+                        </button>
+                        
+                        <button type="button" class="response-btn shy-btn" data-response="yes-shy">
+                            <span class="btn-icon">🥺</span>
+                            <span class="btn-text">I'm shy but yes</span>
+                        </button>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span class="submit-text">Send My Response</span>
+                        <span class="submit-icon">💌</span>
+                    </button>
+                </form>
+                
+                <!-- Success Message (Initially Hidden) -->
+                <div class="success-message" id="successMessage">
+                    <div class="success-icon">🎉</div>
+                    <h3 class="success-title">You've Made My Day! 💕</h3>
+                    <p class="success-text">I'm so excited to spend Valentine's Day with you! I'll reach out soon with more details.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p class="footer-text">Made with 💖 for someone truly special</p>
+                <p class="footer-subtext">© 2026 Adam for Jazca</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
